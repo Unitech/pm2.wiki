@@ -1,10 +1,3 @@
----
-layout: docs
-title: Watch & Restart
-description: Restart process on file change
-permalink: /docs/usage/watch-and-restart/
----
-
 ## Auto restart apps on file change
 
 PM2 can automatically restart your application when a file is modified in the current directory or its subdirectories:
