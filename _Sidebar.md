@@ -1,0 +1,1 @@
+Please checkout our [official wiki](http://pm2.keymetrics.io/) (we only update the github wiki every few months) and there are more content over there.
