@@ -1,10 +1,3 @@
----
-layout: docs
-title: Startup Script
-description: Auto restart PM2 and processes at server reboot
-permalink: /docs/usage/startup/
----
-
 PM2 can generate startup scripts and configure them in order to keep your process list intact across expected or unexpected machine restarts.
 
 *Make sure you upgrade to PM2 > 2.2.x*
