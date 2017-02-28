@@ -1,10 +1,3 @@
----
-layout: docs
-title: Module System
-description: Standalone Node.JS applications runned by PM2
-permalink: /docs/advanced/pm2-module-system/
----
-
 ## PM2 Modules
 
 A PM2 module is a standalone software installed and managed by PM2. These softwares are pulled from the NPM repository and are published as common Javascript libraries on NPM.
