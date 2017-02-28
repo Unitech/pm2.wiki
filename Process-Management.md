@@ -1,10 +1,3 @@
----
-layout: docs
-title: Process Management
-description: Process Management
-permalink: /docs/usage/process-management/
----
-
 ## Managing applications states
 
 PM2 is a process manager. It manages your applications states, so you can start, stop, restart and *delete* processes.
