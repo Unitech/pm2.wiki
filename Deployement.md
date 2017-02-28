@@ -1,10 +1,3 @@
----
-layout: docs
-title: Deployment
-description: Easily deploy applications with PM2
-permalink: /docs/usage/deployment/
----
-
 ## Getting started
 
 PM2 embeds a simple and powerful deployment system with revision tracing. [Another step by step tutorial here](https://keymetrics.io/2014/06/25/ecosystem-json-deploy-and-iterate-faster/).
