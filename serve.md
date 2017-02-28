@@ -1,10 +1,3 @@
----
-layout: docs
-title: Serve
-description: Expose static file over http
-permalink: /docs/usage/expose/
----
-
 # Serve static file over http
 
 ### CLI
