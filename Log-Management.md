@@ -1,10 +1,3 @@
----
-layout: docs
-title: Log Management
-description: Log management with PM2
-permalink: /docs/usage/log-management/
----
-
 ## Log management
 
 PM2 allows you to easily manage your application's logs. You can display the logs coming from all your applications in real-time, flush them, and reload them.
@@ -42,7 +35,7 @@ $ pm2 logs --format
 
 ## Directly output json logs
 
-Starting PM2 `2.4.0`, you can directly ask pm2 to output logs in json using :
+Starting PM2 `2.4.0`, you can directly ask pm2 to output application logs in json using :
   - CLI : `--log-type json`
   - Process file : `"log_type": "json"`
   
