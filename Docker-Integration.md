@@ -1,12 +1,5 @@
----
-layout: docs
-title: Docker Integration
-description: Seamless PM2 integration within Docker
-permalink: /docs/usage/docker-pm2-nodejs/
----
-
 <center style="margin-top: 28px; margin-bottom: 23px">
-<img src="/images/docker_logo.png" title="Docker PM2 Node.js"/>
+<img src="http://pm2.keymetrics.io/images/docker_logo.png" title="Docker PM2 Node.js"/>
 </center>
 
 ## Docker Integration
