@@ -1,10 +1,3 @@
----
-layout: docs
-title: Monitoring
-description: Monitoring applications
-permalink: /docs/usage/monitoring/
----
-
 ## Monitoring CPU/Memory
 
 <center>
