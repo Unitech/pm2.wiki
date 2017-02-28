@@ -1,7 +1,7 @@
 ## Monitoring CPU/Memory
 
 <center>
-<img src="/images/pm2-monit.png" title="PM2 Monit"/>
+<img src="http://pm2.keymetrics.io/images/pm2-monit.png" title="PM2 Monit"/>
 </center>
 
 PM2 gives you a simple way to monitor the resource usage of your application.
