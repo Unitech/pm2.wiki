@@ -1,10 +1,3 @@
----
-layout: docs
-title: Cluster Mode
-description: Cluster Mode for Node.js
-permalink: /docs/usage/cluster-mode/
----
-
 ## Cluster Mode
 
 The **cluster mode** allows networked Node.js applications (http(s)/tcp/udp server) to be scaled accross all CPUs available, without any code modifications. This greatly increases the performance and reliability of your applications, depending on the number of CPUs available.
