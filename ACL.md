@@ -1,4 +1,5 @@
-List all users: cut -d: -f1 /etc/passwd (https://github.com/coderaiser/nicki)
-Get user UID: id -u <username>
-Add group: newgrp jupiter
-Add user to group: usermod -a -G ftp tony
+- List all users: cut -d: -f1 /etc/passwd (https://github.com/coderaiser/nicki)
+- Get user UID: id -u <username>
+- Add group: newgrp jupiter
+- Add user to group: usermod -a -G ftp tony
+- Login as different user: su - <user>
