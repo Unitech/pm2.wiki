@@ -33,6 +33,8 @@ Starting an application in production mode is as easy as:
 ```bash
 $ pm2 start app.js
 ```
+NOTE: If you are running a node.js web site using express try the following:
+$ pm2 start ./bin/www -n SiteName
 
 PM2 is constantly assailed by [more than 700 tests](https://travis-ci.org/Unitech/pm2).
 
