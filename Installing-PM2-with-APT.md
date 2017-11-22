@@ -1,3 +1,5 @@
+(DEPRECATED, USE NPM)
+
 If you just want a fresh install of PM2 without setting up Node.Js, pm2 is avalaible as a `.deb` package!
 
 It is built to work with the latest LTS release of ubuntu.
